@@ -13,7 +13,7 @@ The GUI and walkthrough below were tested in MATLAB R2024a. The core reconstruct
 | Location | Contents |
 |---|---|
 | [`processing/epsi/`](processing/epsi/) | MATLAB GUI, Varian FID import and export, EPSI reconstruction, windowing, optimization, and projection. |
-| [`acquisition/`](acquisition/) | Archived VnmrJ pulse-sequence source [`SEJ.c`](acquisition/SEJ.c) and [acquisition notes](acquisition/README.md). |
+| [`acquisition/`](acquisition/) | VnmrJ pulse-sequence source [`SCALAR.c`](acquisition/SCALAR.c) and [acquisition notes](acquisition/README.md). |
 | [`raw/`](raw/) | Experimental FIDs grouped by sample, with a plain-text list of GUI settings in each sample folder. |
 | [`processing/processed_data/`](processing/processed_data/) | Archived 2D SVGs, projection FIDs, magnitude matrices, and BPPSTE-DOSY fit results. |
 | [`Figures/`](Figures/) | TIFF figures for the manuscript and Supporting Information. |
