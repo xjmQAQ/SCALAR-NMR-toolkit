@@ -1,0 +1,12 @@
+Input fid: grape_juice_SCALAR_170ms.fid
+Block: 1
+np1 total: 200 | np2: 256 | step: 201
+fn1: 130 | fn2: 1024 | Ta (us): 400
+Spectrum: Magnitude | Data: +Ga + -Ga | Auto shear and F1 align: On
+
+Advanced Processing
++Ga offset: 2 | -Ga offset: 2 | Sum F1 shift: 0
+FID shift (us): 0 | Grad dead (us): 0
+Data: +Ga + -Ga | Projection: Sum | Spatial window: Uniform
+2D F1 window: None | 2D F2 window: None | Projection F2: None
+First layer–Last layer: 94–100 (α-glucose), 61–69 (β-glucose), 33–39 (β-fructofuranose)

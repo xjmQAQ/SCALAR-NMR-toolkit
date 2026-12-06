@@ -1,0 +1,12 @@
+Input fid: organic_mixture_SCALAR_90ms.fid
+Block: 1
+np1 total: 150 | np2: 400 | step: 126
+fn1: 95 | fn2: 1024 | Ta (us): 250
+Spectrum: Magnitude | Data: -Ga | Auto shear and F1 align: On
+
+Advanced Processing
++Ga offset: 0 | -Ga offset: 0 | Sum F1 shift: 0
+FID shift (us): 0 | Grad dead (us): 0
+Data: +Ga + -Ga | Projection: Sum | Spatial window: Uniform
+2D F1 window: None | 2D F2 window: None | Projection F2: None
+First layer–Last layer: 69–75 (propyl acetate), 51–55 (ethyl 3-bromopropionate), 25–29 (1-chlorobutane)

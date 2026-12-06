@@ -1,0 +1,12 @@
+Input fid: 17beta_estradiol_SCALAR_70ms.fid
+Block: 1
+np1 total: 150 | np2: 128 | step: 151
+fn1: 95 | fn2: 1024 | Ta (us): 300
+Spectrum: Magnitude | Data: +Ga + -Ga | Auto shear and F1 align: On
+
+Advanced Processing
++Ga offset: 2 | -Ga offset: 2 | Sum F1 shift: 0
+FID shift (us): 0 | Grad dead (us): 0
+Data: +Ga + -Ga | Projection: Sum | Spatial window: Uniform
+2D F1 window: None | 2D F2 window: None | Projection F2: None
+First layer–Last layer: 54–60 (H11α), 35–43 (H15α)

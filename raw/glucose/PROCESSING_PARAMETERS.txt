@@ -1,0 +1,26 @@
+Input fid: glucose_homo_SCALAR_190ms.fid
+Block: 1
+np1 total: 200 | np2: 256 | step: 201
+fn1: 125 | fn2: 1024 | Ta (us): 400
+Spectrum: Magnitude | Data: +Ga + -Ga | Auto shear and F1 align: On
+
+Advanced Processing
++Ga offset: 2 | -Ga offset: 2 | Sum F1 shift: 0
+FID shift (us): 0 | Grad dead (us): 0
+Data: +Ga + -Ga | Projection: Sum | Spatial window: Uniform
+2D F1 window: None | 2D F2 window: None | Projection F2: None
+First layer–Last layer: 76–82 (α), 45–52 (β)
+
+Input fid: glucose_inhomo_SCALAR_130ms.fid
+Block: 1
+np1 total: 200 | np2: 256 | step: 201
+fn1: 105 | fn2: 1024 | Ta (us): 400
+Spectrum: Magnitude | Data: +Ga + -Ga | Auto shear and F1 align: On
+
+Advanced Processing
+2D reconstruction: fn1 105 | +Ga offset 0 | -Ga offset 0
+1D projection: fn1 100 | +Ga offset 2 | -Ga offset 0
+Sum F1 shift: 0 | FID shift (us): 0 | Grad dead (us): 0
+Data: +Ga + -Ga | Projection: Sum | Spatial window: Uniform
+2D F1 window: None | 2D F2 window: None | Projection F2: None
+First layer–Last layer: 57–67 (α), 36–42 (β)
