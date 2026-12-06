@@ -28,14 +28,14 @@ The GUI and walkthrough below were tested in MATLAB R2024a. The core reconstruct
 
 ## Launch the GUI
 
-Set the MATLAB current folder to the repository root and run the following commands.
+Open [`EPSIProcessorGUI.m`](processing/epsi/EPSIProcessorGUI.m) in the MATLAB Editor and click **Run**. If MATLAB prompts you to locate the file on the MATLAB path, choose **Add to Path**. You can also start the GUI from the Command Window with the repository root as the current folder.
 
 ```matlab
 addpath(fullfile(pwd, 'processing', 'epsi'));
 EPSIProcessorGUI
 ```
 
-Use **Browse** to select the input `.fid` folder and, optionally, an output directory. Enter the settings for the selected sample, choose its block, and click **Process**. For the packaged glucose FIDs, use **Block 1**. The shimmed 190 ms FID contains the third block of the original array, and the offset-shim 130 ms FID contains the first. The grape BPPSTE acquisition retains all 15 gradient increments.
+Use **Browse** to select the input `.fid` folder, or drag the entire folder onto the EPSI Processor window. Choose an output directory if needed. Enter the settings for the selected sample, choose its block, and click **Process**. For the packaged glucose FIDs, use **Block 1**. The shimmed 190 ms FID contains the third block of the original array, and the offset-shim 130 ms FID contains the first. The grape BPPSTE acquisition retains all 15 gradient increments.
 
 - [Organic mixture settings](raw/organic-mixture/PROCESSING_PARAMETERS.txt)
 - [17β-Estradiol settings](raw/17beta-estradiol/PROCESSING_PARAMETERS.txt)
@@ -69,7 +69,7 @@ Use **Browse** to select the input `.fid` folder and, optionally, an output dire
 | **+Ga offset**, **-Ga offset**, **Sum F1 shift** | Adjust the raw start position for each polarity, in samples, and apply an additional fractional F1-point shift to `+Ga` before the coherent sum. |
 | **Data**, **Spectrum**, **Map plot**, **Levels** | Select the polarity and spectrum mode, view contours or an intensity image, and adjust contour levels. |
 | **2D F1 window**, **2D F2 window** | Apply separable time-domain apodization. Options include None, Exponential, Gaussian, Cosine-bell, and Sinc. The parameter controls line broadening in Hz, the Gaussian width fraction, the cosine exponent, or the sinc scale, respectively. |
-| **First layer**, **Last layer**, **All layers** | Enter or reset the inclusive projection range. You can also drag the red boundaries on the map. |
+| **First layer**, **Last layer**, **All layers** | Set the inclusive projection range by entering the two layer numbers or dragging either solid red horizontal line on the 2D map. The 1D preview updates as you adjust the range. **All layers** resets the selection. |
 | **Projection**, **Spatial window**, **Preserve mean weight** | Choose Sum or Mean, set the layer weights, and optionally normalize their mean to one. Spatial windows include Uniform, Hann, Hamming, Tukey, and Gaussian. |
 | **Projection F2** | Apply a separate time-domain window to the 1D projection. The lower panel shows the plotted projection. |
 
@@ -83,12 +83,12 @@ Use **Browse** to select the input `.fid` folder and, optionally, an output dire
 
 ## Walkthrough with shimmed D-glucose
 
-1. Open [`glucose_homo_SCALAR_190ms.fid`](raw/glucose/glucose_homo_SCALAR_190ms.fid/). Set **np1 total** to 200, **np2** to 256, **step** to 201, **fn1** to 125, **fn2** to 1024, and **Ta (us)** to 400. Choose **Magnitude**, **+Ga + -Ga**, and **contour**, with **Auto shear and F1 align** enabled. Click **Process**.
+1. Click **Browse** to select [`glucose_homo_SCALAR_190ms.fid`](raw/glucose/glucose_homo_SCALAR_190ms.fid/), or drag the folder into the GUI. Set **np1 total** to 200, **np2** to 256, **step** to 201, **fn1** to 125, **fn2** to 1024, and **Ta (us)** to 400. Choose **Magnitude**, **+Ga + -Ga**, and **contour**, with **Auto shear and F1 align** enabled. Click **Process**.
 2. Open **Advanced processing** and set both polarity offsets to 2. The main window updates to the corrected 2D spectrum.
 
 ![EPSI Processor showing the combined-polarity 2D magnitude spectrum of shimmed D-glucose](docs/glucose-homo-2d.png)
 
-3. Set **First layer** to 76 and **Last layer** to 82 for the α-D-glucopyranose network. Select **Sum** and **Uniform**, with **2D F1 window**, **2D F2 window**, and **Projection F2** set to **None**. Inspect the 1D curve in the lower panel. The β-D-glucopyranose projection uses layers 45–52.
+3. Enter **First layer** 76 and **Last layer** 82, or drag the two solid red lines to those layers on the 2D map, to select the α-D-glucopyranose network. Select **Sum** and **Uniform**, with **2D F1 window**, **2D F2 window**, and **Projection F2** set to **None**. Inspect the 1D curve in the lower panel. The β-D-glucopyranose projection uses layers 45–52.
 
 ![EPSI Advanced Processing showing the selected layers 76–82 and the resulting 1D spectrum](docs/glucose-homo-alpha-projection.png)
 
